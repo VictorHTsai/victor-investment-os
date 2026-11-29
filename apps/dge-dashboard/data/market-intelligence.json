@@ -1,12 +1,12 @@
 {
   "schema_version": "btc-market-intelligence-v3",
-  "as_of": "2026-11-28T20:57:15.901006+00:00",
+  "as_of": "2026-11-29T02:07:40.127553+00:00",
   "modules": {
     "derivatives": {
       "status": "NEUTRAL",
-      "funding_7d_avg_pct": 0.0034,
-      "funding_30d_avg_pct": 0.0045,
-      "funding_30d_percentile": 46.7,
+      "funding_7d_avg_pct": 0.0038,
+      "funding_30d_avg_pct": 0.0044,
+      "funding_30d_percentile": 55.6,
       "open_interest_7d_change_pct": -0.24,
       "open_interest_30d_percentile": 13.3,
       "source": "OKX Public API",
@@ -21,28 +21,28 @@
     },
     "stress": {
       "status": "NORMAL",
-      "btc_price_7d_change_pct": -1.4,
-      "realized_vol_7d_pct": 25.3,
-      "realized_vol_30d_pct": 48.3,
-      "volume_ratio": 1.03,
+      "btc_price_7d_change_pct": -3.03,
+      "realized_vol_7d_pct": 21.5,
+      "realized_vol_30d_pct": 48.2,
+      "volume_ratio": 0.97,
       "drawdown_30d_pct": -26.3,
       "source": "Coinbase Exchange public candles"
     },
     "capital_flow": {
       "status": "NEGATIVE",
       "etf_flow_7d_usd_m": -3201.1,
-      "etf_flow_30d_usd_m": -4498.4,
+      "etf_flow_30d_usd_m": -4297.4,
       "positive_days_7d": 0,
-      "observations": 14,
+      "observations": 13,
       "source": "Farside Investors"
     },
     "liquidity": {
       "status": "CONTRACTING",
-      "stablecoin_supply_usd_b": 281.32,
-      "stablecoin_supply_7d_change_pct": -0.4,
-      "stablecoin_supply_30d_change_pct": -5.45,
-      "stablecoin_supply_90d_change_pct": -5.84,
-      "stablecoin_30d_acceleration_pp": -3.43,
+      "stablecoin_supply_usd_b": 280.76,
+      "stablecoin_supply_7d_change_pct": -0.59,
+      "stablecoin_supply_30d_change_pct": -5.53,
+      "stablecoin_supply_90d_change_pct": -6.07,
+      "stablecoin_30d_acceleration_pp": -3.42,
       "source": "DefiLlama Stablecoins API"
     },
     "onchain": {
