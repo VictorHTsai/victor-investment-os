@@ -1,12 +1,12 @@
 {
   "schema_version": "btc-market-intelligence-v3",
-  "as_of": "2026-12-06T01:43:00.452436+00:00",
+  "as_of": "2026-12-06T10:27:22.916093+00:00",
   "modules": {
     "derivatives": {
       "status": "DELEVERAGING",
       "funding_7d_avg_pct": 0.0036,
       "funding_30d_avg_pct": 0.0031,
-      "funding_30d_percentile": 34.4,
+      "funding_30d_percentile": 33.3,
       "open_interest_7d_change_pct": -20.88,
       "open_interest_30d_percentile": 3.3,
       "source": "OKX Public API",
@@ -21,11 +21,11 @@
     },
     "stress": {
       "status": "EXTREME",
-      "btc_price_7d_change_pct": -27.4,
-      "realized_vol_7d_pct": 140.0,
-      "realized_vol_30d_pct": 83.2,
-      "volume_ratio": 2.0,
-      "drawdown_30d_pct": -42.6,
+      "btc_price_7d_change_pct": -25.22,
+      "realized_vol_7d_pct": 142.8,
+      "realized_vol_30d_pct": 84.4,
+      "volume_ratio": 2.03,
+      "drawdown_30d_pct": -40.8,
       "source": "Coinbase Exchange public candles"
     },
     "capital_flow": {
@@ -38,19 +38,19 @@
     },
     "liquidity": {
       "status": "CONTRACTING",
-      "stablecoin_supply_usd_b": 278.03,
-      "stablecoin_supply_7d_change_pct": -0.97,
-      "stablecoin_supply_30d_change_pct": -4.48,
-      "stablecoin_supply_90d_change_pct": -7.26,
-      "stablecoin_30d_acceleration_pp": -0.1,
+      "stablecoin_supply_usd_b": 278.06,
+      "stablecoin_supply_7d_change_pct": -0.96,
+      "stablecoin_supply_30d_change_pct": -4.47,
+      "stablecoin_supply_90d_change_pct": -7.25,
+      "stablecoin_30d_acceleration_pp": -0.09,
       "source": "DefiLlama Stablecoins API"
     },
     "onchain": {
       "status": "STABLE",
       "active_addresses_7d_avg": 772392,
       "active_addresses_7d_vs_30d_pct": 11.67,
-      "transactions_7d_avg": 516887,
-      "transactions_7d_vs_30d_pct": -7.99,
+      "transactions_7d_avg": 487953,
+      "transactions_7d_vs_30d_pct": -13.33,
       "hash_rate_30d_change_pct": 1.5,
       "latest_observation": "2026-12-05",
       "interpretation": "Network activity is mixed or near its recent baseline.",
