@@ -1,28 +1,28 @@
 {
   "schema_version": "dge.v1",
   "symbol": "BTC-USD",
-  "as_of": "2026-12-13T08:37:50.973524+00:00",
+  "as_of": "2026-12-14T00:59:25.403473+00:00",
   "factors": {
-    "R": 30.692608287404493,
-    "L": 36.0,
+    "R": 29.456522003359503,
+    "L": 35.5,
     "F": 22.8,
     "C": 50.0,
-    "P": 24.214392373874645,
-    "V": 1.9551192216060258,
-    "D": 55.43,
+    "P": 21.022396719459902,
+    "V": 0.3215092501616468,
+    "D": 49.775,
     "E": 0.0,
-    "T": 3.910238443212055
+    "T": 0.6430185003233002
   },
   "states": {
-    "accumulation": 0.16428456072838746,
-    "test": 0.09709268726134,
-    "shakeout": 0.0889193905130713,
-    "markup": 0.09733999415054265,
-    "distribution": 0.23494902069307616,
-    "neutral": 0.3174143466535825
+    "accumulation": 0.16820577894459562,
+    "test": 0.09683913935164917,
+    "shakeout": 0.0865990016691524,
+    "markup": 0.1022041938323025,
+    "distribution": 0.2266029915612576,
+    "neutral": 0.3195488946410427
   },
   "dominant_state": "neutral",
-  "confidence": 0.3174143466535825,
+  "confidence": 0.3195488946410427,
   "expected_next_observations": [
     "wait for discriminating observation"
   ],
@@ -37,7 +37,7 @@
     "C": "UNAVAILABLE_NEUTRAL_50"
   },
   "methodology": "DGE_V1_RULE_BASED_BASELINE",
-  "price": 48419.79,
+  "price": 47708.17,
   "data_mode": "PARTIAL_LIVE",
   "live_factors": [
     "R",
@@ -65,9 +65,9 @@
       "next_event": null
     },
     "realized_market": {
-      "daily_abs_return_pct": 1.71,
-      "return_abs_percentile": 65.2,
-      "volume_7d_vs_30d": 0.83
+      "daily_abs_return_pct": 0.29,
+      "return_abs_percentile": 22.5,
+      "volume_7d_vs_30d": 0.64
     },
     "rule": "max(scheduled_macro_risk, realized_market_shock)"
   }
