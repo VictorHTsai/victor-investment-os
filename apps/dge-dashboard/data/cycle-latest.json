@@ -1,10 +1,10 @@
 {
   "schema_version": "btc-cycle-strategic-v1",
-  "as_of": "2026-12-18T02:23:27.371327+00:00",
+  "as_of": "2026-12-18T09:41:17.181391+00:00",
   "methodology": "BLOCK_HEIGHT_TARGET_CADENCE_500D",
   "source": "mempool.space public API",
   "target_halving_height": 1050000,
-  "current_block_height": 980618,
+  "current_block_height": 980655,
   "projection_minutes_per_block": 10.0,
   "estimated_halving": "2028-04-12",
   "exact_buy_date": "2026-11-29",
