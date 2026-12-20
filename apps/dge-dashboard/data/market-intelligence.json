@@ -1,31 +1,31 @@
 {
   "schema_version": "btc-market-intelligence-v3",
-  "as_of": "2026-12-20T18:27:52.681511+00:00",
+  "as_of": "2026-12-20T22:27:20.109483+00:00",
   "modules": {
     "derivatives": {
       "status": "NEUTRAL",
       "funding_7d_avg_pct": 0.0035,
       "funding_30d_avg_pct": 0.002,
       "funding_30d_percentile": 67.8,
-      "open_interest_7d_change_pct": -3.38,
-      "open_interest_30d_percentile": 16.7,
+      "open_interest_7d_change_pct": -4.71,
+      "open_interest_30d_percentile": 3.3,
       "source": "OKX Public API",
       "audit": {
         "oi_observations": 30,
-        "oi_current": 2161470210.3575,
+        "oi_current": 2131722000.5188,
         "oi_7d_ago": 2237161666.9628,
-        "oi_30d_min": 2135487179.445,
+        "oi_30d_min": 2131722000.5188,
         "oi_30d_max": 3062477576.099,
         "current_equals_30d_max": false
       }
     },
     "stress": {
       "status": "NORMAL",
-      "btc_price_7d_change_pct": -1.77,
-      "realized_vol_7d_pct": 47.5,
-      "realized_vol_30d_pct": 85.1,
+      "btc_price_7d_change_pct": -2.46,
+      "realized_vol_7d_pct": 48.3,
+      "realized_vol_30d_pct": 85.2,
       "volume_ratio": 0.7,
-      "drawdown_30d_pct": -23.6,
+      "drawdown_30d_pct": -24.2,
       "source": "Coinbase Exchange public candles"
     },
     "capital_flow": {
@@ -38,11 +38,11 @@
     },
     "liquidity": {
       "status": "STABLE",
-      "stablecoin_supply_usd_b": 279.0,
+      "stablecoin_supply_usd_b": 279.02,
       "stablecoin_supply_7d_change_pct": -0.74,
       "stablecoin_supply_30d_change_pct": -1.26,
-      "stablecoin_supply_90d_change_pct": -7.06,
-      "stablecoin_30d_acceleration_pp": 4.6,
+      "stablecoin_supply_90d_change_pct": -7.05,
+      "stablecoin_30d_acceleration_pp": 4.61,
       "source": "DefiLlama Stablecoins API"
     },
     "onchain": {
