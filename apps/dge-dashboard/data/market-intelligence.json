@@ -1,31 +1,31 @@
 {
   "schema_version": "btc-market-intelligence-v3",
-  "as_of": "2026-12-21T02:11:18.795437+00:00",
+  "as_of": "2026-12-21T08:59:11.426834+00:00",
   "modules": {
     "derivatives": {
-      "status": "DELEVERAGING",
-      "funding_7d_avg_pct": 0.0038,
-      "funding_30d_avg_pct": 0.0021,
-      "funding_30d_percentile": 54.4,
-      "open_interest_7d_change_pct": -5.69,
-      "open_interest_30d_percentile": 3.3,
+      "status": "NEUTRAL",
+      "funding_7d_avg_pct": 0.0041,
+      "funding_30d_avg_pct": 0.0022,
+      "funding_30d_percentile": 85.6,
+      "open_interest_7d_change_pct": -4.07,
+      "open_interest_30d_percentile": 6.7,
       "source": "OKX Public API",
       "audit": {
         "oi_observations": 30,
-        "oi_current": 2109787875.3654,
+        "oi_current": 2146048144.2759,
         "oi_7d_ago": 2237161666.9628,
-        "oi_30d_min": 2109787875.3654,
+        "oi_30d_min": 2135487179.445,
         "oi_30d_max": 3062477576.099,
         "current_equals_30d_max": false
       }
     },
     "stress": {
       "status": "NORMAL",
-      "btc_price_7d_change_pct": 0.53,
-      "realized_vol_7d_pct": 39.3,
-      "realized_vol_30d_pct": 84.9,
-      "volume_ratio": 0.64,
-      "drawdown_30d_pct": -24.9,
+      "btc_price_7d_change_pct": -0.57,
+      "realized_vol_7d_pct": 41.5,
+      "realized_vol_30d_pct": 85.2,
+      "volume_ratio": 0.65,
+      "drawdown_30d_pct": -25.7,
       "source": "Coinbase Exchange public candles"
     },
     "capital_flow": {
@@ -38,19 +38,19 @@
     },
     "liquidity": {
       "status": "STABLE",
-      "stablecoin_supply_usd_b": 279.13,
+      "stablecoin_supply_usd_b": 279.11,
       "stablecoin_supply_7d_change_pct": -0.69,
       "stablecoin_supply_30d_change_pct": -0.9,
-      "stablecoin_supply_90d_change_pct": -7.24,
-      "stablecoin_30d_acceleration_pp": 5.33,
+      "stablecoin_supply_90d_change_pct": -7.25,
+      "stablecoin_30d_acceleration_pp": 5.32,
       "source": "DefiLlama Stablecoins API"
     },
     "onchain": {
       "status": "STABLE",
       "active_addresses_7d_avg": 662904,
       "active_addresses_7d_vs_30d_pct": -3.92,
-      "transactions_7d_avg": 558958,
-      "transactions_7d_vs_30d_pct": 2.86,
+      "transactions_7d_avg": 538620,
+      "transactions_7d_vs_30d_pct": -1.62,
       "hash_rate_30d_change_pct": -6.95,
       "latest_observation": "2026-12-20",
       "interpretation": "Network activity is mixed or near its recent baseline.",
