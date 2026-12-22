@@ -1,19 +1,19 @@
 {
   "schema_version": "btc-market-intelligence-v3",
-  "as_of": "2026-12-22T08:58:44.541131+00:00",
+  "as_of": "2026-12-22T22:01:04.708118+00:00",
   "modules": {
     "derivatives": {
       "status": "NEUTRAL",
-      "funding_7d_avg_pct": 0.0037,
-      "funding_30d_avg_pct": 0.0022,
-      "funding_30d_percentile": 40.0,
-      "open_interest_7d_change_pct": 2.12,
-      "open_interest_30d_percentile": 20.0,
+      "funding_7d_avg_pct": 0.0038,
+      "funding_30d_avg_pct": 0.0023,
+      "funding_30d_percentile": 91.1,
+      "open_interest_7d_change_pct": 2.26,
+      "open_interest_30d_percentile": 33.3,
       "source": "OKX Public API",
       "audit": {
         "oi_observations": 30,
-        "oi_current": 2180769214.1115,
-        "oi_7d_ago": 2135487179.445,
+        "oi_current": 2204883485.8335,
+        "oi_7d_ago": 2156101657.8998,
         "oi_30d_min": 2135487179.445,
         "oi_30d_max": 3062477576.099,
         "current_equals_30d_max": false
@@ -21,26 +21,26 @@
     },
     "stress": {
       "status": "NORMAL",
-      "btc_price_7d_change_pct": 2.86,
-      "realized_vol_7d_pct": 38.7,
-      "realized_vol_30d_pct": 85.4,
-      "volume_ratio": 0.58,
-      "drawdown_30d_pct": -25.6,
+      "btc_price_7d_change_pct": 8.35,
+      "realized_vol_7d_pct": 59.3,
+      "realized_vol_30d_pct": 88.1,
+      "volume_ratio": 0.64,
+      "drawdown_30d_pct": -21.7,
       "source": "Coinbase Exchange public candles"
     },
     "capital_flow": {
       "status": "NEGATIVE",
-      "etf_flow_7d_usd_m": -1316.2,
+      "etf_flow_7d_usd_m": -1119.0,
       "etf_flow_30d_usd_m": -1799.0,
       "positive_days_7d": 1,
-      "observations": 13,
+      "observations": 14,
       "source": "Farside Investors"
     },
     "liquidity": {
       "status": "STABLE",
-      "stablecoin_supply_usd_b": 278.89,
+      "stablecoin_supply_usd_b": 278.88,
       "stablecoin_supply_7d_change_pct": -0.64,
-      "stablecoin_supply_30d_change_pct": -0.97,
+      "stablecoin_supply_30d_change_pct": -0.98,
       "stablecoin_supply_90d_change_pct": -7.45,
       "stablecoin_30d_acceleration_pp": 5.12,
       "source": "DefiLlama Stablecoins API"
