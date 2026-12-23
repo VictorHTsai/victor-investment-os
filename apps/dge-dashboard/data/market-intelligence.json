@@ -1,19 +1,19 @@
 {
   "schema_version": "btc-market-intelligence-v3",
-  "as_of": "2026-12-23T10:11:14.932659+00:00",
+  "as_of": "2026-12-23T23:01:12.686406+00:00",
   "modules": {
     "derivatives": {
       "status": "NEUTRAL",
-      "funding_7d_avg_pct": 0.0045,
-      "funding_30d_avg_pct": 0.0025,
-      "funding_30d_percentile": 97.8,
-      "open_interest_7d_change_pct": 4.7,
-      "open_interest_30d_percentile": 40.0,
+      "funding_7d_avg_pct": 0.0046,
+      "funding_30d_avg_pct": 0.0026,
+      "funding_30d_percentile": 100.0,
+      "open_interest_7d_change_pct": 4.43,
+      "open_interest_30d_percentile": 46.7,
       "source": "OKX Public API",
       "audit": {
         "oi_observations": 30,
-        "oi_current": 2257422070.4795,
-        "oi_7d_ago": 2156101657.8998,
+        "oi_current": 2269914130.3858,
+        "oi_7d_ago": 2173614753.9603,
         "oi_30d_min": 2135487179.445,
         "oi_30d_max": 3062477576.099,
         "current_equals_30d_max": false
@@ -21,19 +21,19 @@
     },
     "stress": {
       "status": "NORMAL",
-      "btc_price_7d_change_pct": 7.23,
-      "realized_vol_7d_pct": 60.9,
-      "realized_vol_30d_pct": 88.4,
-      "volume_ratio": 0.56,
-      "drawdown_30d_pct": -22.0,
+      "btc_price_7d_change_pct": 6.79,
+      "realized_vol_7d_pct": 61.6,
+      "realized_vol_30d_pct": 88.5,
+      "volume_ratio": 0.61,
+      "drawdown_30d_pct": -22.4,
       "source": "Coinbase Exchange public candles"
     },
     "capital_flow": {
       "status": "NEGATIVE",
-      "etf_flow_7d_usd_m": -1196.3,
+      "etf_flow_7d_usd_m": -903.1,
       "etf_flow_30d_usd_m": -1160.7,
       "positive_days_7d": 1,
-      "observations": 13,
+      "observations": 14,
       "source": "Farside Investors"
     },
     "liquidity": {
