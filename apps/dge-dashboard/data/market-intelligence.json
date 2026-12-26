@@ -1,18 +1,18 @@
 {
   "schema_version": "btc-market-intelligence-v3",
-  "as_of": "2026-12-26T00:04:52.180679+00:00",
+  "as_of": "2026-12-26T05:58:42.499058+00:00",
   "modules": {
     "derivatives": {
       "status": "ACTIVE",
       "funding_7d_avg_pct": 0.0043,
       "funding_30d_avg_pct": 0.0025,
       "funding_30d_percentile": 61.1,
-      "open_interest_7d_change_pct": 6.98,
-      "open_interest_30d_percentile": 60.0,
+      "open_interest_7d_change_pct": 5.24,
+      "open_interest_30d_percentile": 56.7,
       "source": "OKX Public API",
       "audit": {
         "oi_observations": 30,
-        "oi_current": 2421361649.0465,
+        "oi_current": 2381978683.4571,
         "oi_7d_ago": 2263445684.5096,
         "oi_30d_min": 2135487179.445,
         "oi_30d_max": 3062477576.099,
@@ -21,11 +21,11 @@
     },
     "stress": {
       "status": "NORMAL",
-      "btc_price_7d_change_pct": 5.95,
-      "realized_vol_7d_pct": 64.3,
-      "realized_vol_30d_pct": 89.5,
-      "volume_ratio": 0.55,
-      "drawdown_30d_pct": -16.8,
+      "btc_price_7d_change_pct": 4.02,
+      "realized_vol_7d_pct": 65.7,
+      "realized_vol_30d_pct": 89.8,
+      "volume_ratio": 0.56,
+      "drawdown_30d_pct": -18.4,
       "source": "Coinbase Exchange public candles"
     },
     "capital_flow": {
@@ -38,21 +38,21 @@
     },
     "liquidity": {
       "status": "STABLE",
-      "stablecoin_supply_usd_b": 278.81,
-      "stablecoin_supply_7d_change_pct": -0.47,
-      "stablecoin_supply_30d_change_pct": -0.99,
-      "stablecoin_supply_90d_change_pct": -7.61,
+      "stablecoin_supply_usd_b": 278.94,
+      "stablecoin_supply_7d_change_pct": 0.06,
+      "stablecoin_supply_30d_change_pct": -0.85,
+      "stablecoin_supply_90d_change_pct": -7.57,
       "stablecoin_30d_acceleration_pp": 4.81,
       "source": "DefiLlama Stablecoins API"
     },
     "onchain": {
       "status": "CONTRACTING",
-      "active_addresses_7d_avg": 613008,
-      "active_addresses_7d_vs_30d_pct": -10.52,
-      "transactions_7d_avg": 531328,
-      "transactions_7d_vs_30d_pct": -2.03,
-      "hash_rate_30d_change_pct": -12.07,
-      "latest_observation": "2026-12-24",
+      "active_addresses_7d_avg": 589588,
+      "active_addresses_7d_vs_30d_pct": -13.08,
+      "transactions_7d_avg": 583674,
+      "transactions_7d_vs_30d_pct": 7.93,
+      "hash_rate_30d_change_pct": -21.96,
+      "latest_observation": "2026-12-25",
       "interpretation": "Network activity is weakening relative to its recent baseline.",
       "source": "Coin Metrics Community API",
       "audit": {
