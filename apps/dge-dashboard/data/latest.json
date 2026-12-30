@@ -1,33 +1,34 @@
 {
   "schema_version": "dge.v1",
   "symbol": "BTC-USD",
-  "as_of": "2026-12-30T00:43:11.720593+00:00",
+  "as_of": "2026-12-30T07:57:14.470150+00:00",
   "factors": {
-    "R": 64.98116264879923,
-    "L": 35.5,
-    "F": 56.236000000000004,
+    "R": 65.93691012026282,
+    "L": 39.5,
+    "F": 56.212,
     "C": 50.0,
-    "P": 30.86410905578294,
-    "V": 73.66939177619737,
-    "D": 56.955,
+    "P": 33.21248678115371,
+    "V": 75.88590690852438,
+    "D": 55.605,
     "E": 0.0,
-    "T": 52.66121644760526
+    "T": 48.22818618295124
   },
   "states": {
-    "accumulation": 0.08774989028786803,
-    "test": 0.21596909366961822,
-    "shakeout": 0.16933925330419689,
-    "markup": 0.15377290482895575,
-    "distribution": 0.14918543841970355,
-    "neutral": 0.22398341948965772
+    "accumulation": 0.09114304177338715,
+    "test": 0.21992671784492296,
+    "shakeout": 0.1749585433054456,
+    "markup": 0.15977366832741782,
+    "distribution": 0.1426557442629133,
+    "neutral": 0.21154228448591322
   },
-  "dominant_state": "neutral",
-  "confidence": 0.22398341948965772,
+  "dominant_state": "test",
+  "confidence": 0.21992671784492296,
   "expected_next_observations": [
-    "wait for discriminating observation"
+    "observe spot selling elasticity",
+    "observe OI/liquidation flush and reclaim"
   ],
   "invalidators": [
-    "none: low confidence is the state"
+    "shock creates persistent spot selling"
   ],
   "provenance": {
     "OHLCV": "Coinbase Exchange",
@@ -37,7 +38,7 @@
     "C": "UNAVAILABLE_NEUTRAL_50"
   },
   "methodology": "DGE_V1_RULE_BASED_BASELINE",
-  "price": 48146.47,
+  "price": 48536.42,
   "data_mode": "PARTIAL_LIVE",
   "live_factors": [
     "R",
@@ -65,9 +66,9 @@
       "next_event": null
     },
     "realized_market": {
-      "daily_abs_return_pct": 0.24,
-      "return_abs_percentile": 14.6,
-      "volume_7d_vs_30d": 0.44
+      "daily_abs_return_pct": 1.06,
+      "return_abs_percentile": 46.1,
+      "volume_7d_vs_30d": 0.45
     },
     "rule": "max(scheduled_macro_risk, realized_market_shock)"
   }
