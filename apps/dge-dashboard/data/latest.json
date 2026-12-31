@@ -1,28 +1,28 @@
 {
   "schema_version": "dge.v1",
   "symbol": "BTC-USD",
-  "as_of": "2026-12-30T22:09:45.370631+00:00",
+  "as_of": "2026-12-31T02:46:09.059151+00:00",
   "factors": {
-    "R": 67.13372897105378,
-    "L": 58.5,
-    "F": 55.708,
+    "R": 69.35041822164172,
+    "L": 41.5,
+    "F": 58.184,
     "C": 50.0,
-    "P": 36.345805018705114,
-    "V": 78.84328774760226,
-    "D": 42.71,
+    "P": 49.85592161226337,
+    "V": 84.31563171125856,
+    "D": 50.655,
     "E": 0.0,
-    "T": 42.31342450479549
+    "T": 31.36873657748287
   },
   "states": {
-    "accumulation": 0.10831480120358404,
-    "test": 0.21699614440265438,
-    "shakeout": 0.1759961232097901,
-    "markup": 0.19654546150660546,
-    "distribution": 0.11291626687772507,
-    "neutral": 0.18923120279964095
+    "accumulation": 0.10649494561638581,
+    "test": 0.23190501932701119,
+    "shakeout": 0.20894776401076812,
+    "markup": 0.16585556993924108,
+    "distribution": 0.12040338203242429,
+    "neutral": 0.16639331907416943
   },
   "dominant_state": "test",
-  "confidence": 0.21699614440265438,
+  "confidence": 0.23190501932701119,
   "expected_next_observations": [
     "observe spot selling elasticity",
     "observe OI/liquidation flush and reclaim"
@@ -38,7 +38,7 @@
     "C": "UNAVAILABLE_NEUTRAL_50"
   },
   "methodology": "DGE_V1_RULE_BASED_BASELINE",
-  "price": 49056.71,
+  "price": 50916.21,
   "data_mode": "PARTIAL_LIVE",
   "live_factors": [
     "R",
@@ -55,7 +55,7 @@
   ],
   "factor_status": {
     "F": "NEUTRAL",
-    "D": "DELEVERAGING",
+    "D": "NEUTRAL",
     "C": "DATA PENDING",
     "E": "LIVE"
   },
@@ -66,9 +66,9 @@
       "next_event": null
     },
     "realized_market": {
-      "daily_abs_return_pct": 2.14,
-      "return_abs_percentile": 70.8,
-      "volume_7d_vs_30d": 0.5
+      "daily_abs_return_pct": 1.94,
+      "return_abs_percentile": 64.0,
+      "volume_7d_vs_30d": 0.43
     },
     "rule": "max(scheduled_macro_risk, realized_market_shock)"
   }
