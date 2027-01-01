@@ -1,35 +1,33 @@
 {
   "schema_version": "dge.v1",
   "symbol": "BTC-USD",
-  "as_of": "2026-12-31T18:49:54.641157+00:00",
+  "as_of": "2027-01-01T00:42:10.616786+00:00",
   "factors": {
-    "R": 63.43695156153594,
-    "L": 69.0,
+    "R": 62.42223336617306,
+    "L": 35.5,
     "F": 66.5,
     "C": 50.0,
-    "P": 37.920749624411066,
-    "V": 73.76216891124471,
-    "D": 49.525,
+    "P": 64.85905745087742,
+    "V": 69.89434674095364,
+    "D": 48.75,
     "E": 0.0,
-    "T": 52.475662177510564
+    "T": 60.21130651809272
   },
   "states": {
-    "accumulation": 0.10971009907773074,
-    "test": 0.1903056523762143,
-    "shakeout": 0.1589566806245128,
-    "markup": 0.22114002246707168,
-    "distribution": 0.12895015433356372,
-    "neutral": 0.1909373911209067
+    "accumulation": 0.13390797826025982,
+    "test": 0.17860154372658527,
+    "shakeout": 0.19232868101667713,
+    "markup": 0.16165585725976514,
+    "distribution": 0.13004441296865246,
+    "neutral": 0.20346152676806023
   },
-  "dominant_state": "markup",
-  "confidence": 0.22114002246707168,
+  "dominant_state": "neutral",
+  "confidence": 0.20346152676806023,
   "expected_next_observations": [
-    "spot CVD confirms breakout",
-    "external capital remains positive"
+    "wait for discriminating observation"
   ],
   "invalidators": [
-    "breakout loses equilibrium",
-    "leverage overheats without spot confirmation"
+    "none: low confidence is the state"
   ],
   "provenance": {
     "OHLCV": "Coinbase Exchange",
@@ -39,7 +37,7 @@
     "C": "UNAVAILABLE_NEUTRAL_50"
   },
   "methodology": "DGE_V1_RULE_BASED_BASELINE",
-  "price": 49026.26,
+  "price": 49333.07,
   "data_mode": "PARTIAL_LIVE",
   "live_factors": [
     "R",
@@ -67,9 +65,9 @@
       "next_event": null
     },
     "realized_market": {
-      "daily_abs_return_pct": 1.85,
-      "return_abs_percentile": 59.6,
-      "volume_7d_vs_30d": 0.5
+      "daily_abs_return_pct": 0.04,
+      "return_abs_percentile": 1.1,
+      "volume_7d_vs_30d": 0.45
     },
     "rule": "max(scheduled_macro_risk, realized_market_shock)"
   }

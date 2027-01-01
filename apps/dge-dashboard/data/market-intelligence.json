@@ -1,18 +1,18 @@
 {
   "schema_version": "btc-market-intelligence-v3",
-  "as_of": "2026-12-31T18:49:52.844944+00:00",
+  "as_of": "2027-01-01T00:42:09.026344+00:00",
   "modules": {
     "derivatives": {
       "status": "NEUTRAL",
-      "funding_7d_avg_pct": 0.0028,
-      "funding_30d_avg_pct": 0.0023,
-      "funding_30d_percentile": 100.0,
-      "open_interest_7d_change_pct": -1.25,
-      "open_interest_30d_percentile": 66.7,
+      "funding_7d_avg_pct": 0.0029,
+      "funding_30d_avg_pct": 0.0022,
+      "funding_30d_percentile": 68.9,
+      "open_interest_7d_change_pct": -1.8,
+      "open_interest_30d_percentile": 63.3,
       "source": "OKX Public API",
       "audit": {
         "oi_observations": 30,
-        "oi_current": 2396621824.8289,
+        "oi_current": 2383393465.0949,
         "oi_7d_ago": 2426973377.1841,
         "oi_30d_min": 2135487179.445,
         "oi_30d_max": 3062477576.099,
@@ -20,12 +20,12 @@
       }
     },
     "stress": {
-      "status": "NORMAL",
-      "btc_price_7d_change_pct": -0.3,
-      "realized_vol_7d_pct": 36.9,
-      "realized_vol_30d_pct": 90.9,
-      "volume_ratio": 0.5,
-      "drawdown_30d_pct": -16.7,
+      "status": "LOW",
+      "btc_price_7d_change_pct": -1.07,
+      "realized_vol_7d_pct": 34.2,
+      "realized_vol_30d_pct": 90.7,
+      "volume_ratio": 0.45,
+      "drawdown_30d_pct": -6.5,
       "source": "Coinbase Exchange public candles"
     },
     "capital_flow": {
